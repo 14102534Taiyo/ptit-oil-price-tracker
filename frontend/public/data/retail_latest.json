@@ -1,7 +1,7 @@
 {
-  "effective_date": "2026-11-26",
-  "effective_time": "05:00",
-  "note": "ราคาจริงรายวัน: PTTOR (orapiweb) • Bangchak (ApiOilPrice2) • Caltex (caltex.com)",
+  "effective_date": "2026-11-25",
+  "effective_time": "20:15",
+  "note": "ราคาจริงรายวัน: Bangchak (ApiOilPrice2) • Caltex (caltex.com) | อ้างอิง EPPO: PTTOR",
   "brands": [
     "PTTOR",
     "Bangchak",
@@ -99,15 +99,6 @@
       "delta": 0.0
     },
     {
-      "id": "PG95",
-      "name": "Super Power GSH95 (Premium)",
-      "ptt": 47.05,
-      "bcp": null,
-      "caltex": null,
-      "eppo": null,
-      "delta": 0.0
-    },
-    {
       "id": "P98",
       "name": "Hi Premium 98 Plus (Bangchak)",
       "ptt": null,
@@ -119,18 +110,9 @@
     {
       "id": "PDIESEL",
       "name": "Premium Diesel (Super Power / Hi Premium / Techron)",
-      "ptt": 49.05,
+      "ptt": null,
       "bcp": 49.05,
       "caltex": 49.05,
-      "eppo": null,
-      "delta": 0.0
-    },
-    {
-      "id": "PX99",
-      "name": "Super Power X99 (Premium)",
-      "ptt": 49.05,
-      "bcp": null,
-      "caltex": null,
       "eppo": null,
       "delta": 0.0
     }
