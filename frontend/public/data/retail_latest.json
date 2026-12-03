@@ -11,19 +11,19 @@
     {
       "id": "G95",
       "name": "GASOHOL95 E10",
-      "ptt": 37.44,
-      "bcp": 37.44,
-      "caltex": 37.44,
-      "eppo": 37.44,
+      "ptt": 38.19,
+      "bcp": 38.19,
+      "caltex": 38.19,
+      "eppo": 38.19,
       "delta": 0.0
     },
     {
       "id": "G91",
       "name": "GASOHOL91",
-      "ptt": 37.07,
-      "bcp": 37.07,
-      "caltex": 37.07,
-      "eppo": 37.07,
+      "ptt": 37.82,
+      "bcp": 37.82,
+      "caltex": 37.82,
+      "eppo": 37.82,
       "delta": 0.0
     },
     {
@@ -38,19 +38,19 @@
     {
       "id": "E85",
       "name": "GASOHOL95 E85",
-      "ptt": 30.63,
-      "bcp": 30.63,
+      "ptt": 31.38,
+      "bcp": 31.38,
       "caltex": null,
-      "eppo": 30.63,
+      "eppo": 31.38,
       "delta": 0.0
     },
     {
       "id": "ULG95",
       "name": "ULG95 (Premium)",
-      "ptt": 46.93,
+      "ptt": 47.68,
       "bcp": null,
-      "caltex": 46.91,
-      "eppo": 46.93,
+      "caltex": 47.66,
+      "eppo": 47.68,
       "delta": 0.0
     },
     {
@@ -77,7 +77,7 @@
       "ptt": null,
       "bcp": null,
       "caltex": null,
-      "eppo": 23.21,
+      "eppo": 23.5,
       "delta": 0.0
     },
     {
@@ -86,7 +86,7 @@
       "ptt": null,
       "bcp": null,
       "caltex": null,
-      "eppo": 21.48,
+      "eppo": 21.68,
       "delta": 0.0
     },
     {
