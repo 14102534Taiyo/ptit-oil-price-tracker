@@ -57,8 +57,8 @@
       "id": "HDIESEL",
       "name": "H-DIESEL",
       "ptt": 38.64,
-      "bcp": 39.34,
-      "caltex": 39.34,
+      "bcp": 38.64,
+      "caltex": 38.64,
       "eppo": 39.34,
       "delta": -0.7
     },
@@ -66,8 +66,8 @@
       "id": "B20",
       "name": "H-DIESEL B20",
       "ptt": 32.2,
-      "bcp": 32.9,
-      "caltex": 32.9,
+      "bcp": 32.2,
+      "caltex": 32.2,
       "eppo": 32.9,
       "delta": -0.7
     },
