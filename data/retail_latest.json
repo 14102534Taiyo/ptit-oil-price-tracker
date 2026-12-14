@@ -59,8 +59,8 @@
       "ptt": 38.64,
       "bcp": 38.64,
       "caltex": 38.64,
-      "eppo": 39.34,
-      "delta": -0.7
+      "eppo": 38.64,
+      "delta": 0.0
     },
     {
       "id": "B20",
@@ -68,8 +68,8 @@
       "ptt": 32.2,
       "bcp": 32.2,
       "caltex": 32.2,
-      "eppo": 32.9,
-      "delta": -0.7
+      "eppo": 32.2,
+      "delta": 0.0
     },
     {
       "id": "FO600",
@@ -77,7 +77,7 @@
       "ptt": null,
       "bcp": null,
       "caltex": null,
-      "eppo": 22.64,
+      "eppo": 21.82,
       "delta": 0.0
     },
     {
@@ -86,7 +86,7 @@
       "ptt": null,
       "bcp": null,
       "caltex": null,
-      "eppo": 21.25,
+      "eppo": 20.41,
       "delta": 0.0
     },
     {
